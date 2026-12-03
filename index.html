@@ -79,6 +79,7 @@
         .hero-shot { justify-self: center; }
         .hero-shot img {
             width: min(270px, 70vw);
+            height: auto;
             border-radius: 28px;
             box-shadow: 0 24px 60px rgba(0,0,0,.35);
             display: block;
@@ -113,7 +114,7 @@
             grid-template-columns: repeat(4, 1fr);
             gap: 16px;
         }
-        .shots img { width: 100%; border-radius: 18px; border: 1px solid var(--border); display: block; }
+        .shots img { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 18px; border: 1px solid var(--border); display: block; }
 
         .privacy {
             background: var(--green-light);
@@ -175,7 +176,7 @@
             <p class="hero-note">Gratis, in 6 lingue. Premium facoltativo senza pubblicità.</p>
         </div>
         <div class="hero-shot">
-            <img src="img/01_dashboard.jpg" alt="Schermata principale di NoGoBad con prodotti in scadenza" width="540" height="960">
+            <img src="img/01_dashboard.jpg" alt="Schermata principale di NoGoBad con prodotti in scadenza" width="720" height="1280">
         </div>
     </div>
 </header>
@@ -198,10 +199,10 @@
 <section style="padding-top:0">
     <div class="wrap">
         <div class="shots">
-            <img src="img/03_azioni.jpg" alt="Scorri per segnare un prodotto consumato o buttato" loading="lazy" width="540" height="960">
-            <img src="img/05_spesa.jpg" alt="Lista della spesa" loading="lazy" width="540" height="960">
-            <img src="img/04_risparmio.jpg" alt="Statistiche dello spreco evitato" loading="lazy" width="540" height="960">
-            <img src="img/06_widget.jpg" alt="Widget delle scadenze sulla schermata Home" loading="lazy" width="540" height="960">
+            <img src="img/03_azioni.jpg" alt="Scorri per segnare un prodotto consumato o buttato" loading="lazy" width="720" height="1280">
+            <img src="img/05_spesa.jpg" alt="Lista della spesa" loading="lazy" width="720" height="1280">
+            <img src="img/04_risparmio.jpg" alt="Statistiche dello spreco evitato" loading="lazy" width="720" height="1280">
+            <img src="img/06_widget.jpg" alt="Widget delle scadenze sulla schermata Home" loading="lazy" width="720" height="1280">
         </div>
     </div>
 </section>
